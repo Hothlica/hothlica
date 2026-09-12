@@ -1,4 +1,4 @@
-I wanna make stuff.
+Service ALWAYS available
 
 <!---
 Hothlica/Hothlica is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
