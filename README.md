@@ -1,6 +1,6 @@
 Service ALWAYS available
 
-# Who I Am
-I'm currently a student at the University of Michigan majoring in computer science. I often make code for games or other applications.
-# When Am I Writing This
-It's currently 3AM. My laptop is at 12% battery.
+<!---
+Hothlica/Hothlica is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->
